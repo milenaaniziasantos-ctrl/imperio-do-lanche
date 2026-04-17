@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Império do Lanche 🍔</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-emoji">🍔</span>
+      <p>Preparando seu pedido...</p>
+    </div>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">👑</span>
+        <span class="logo-text">Império<br><em>do Lanche</em></span>
+      </a>
+
+      <nav id="nav">
+        <ul>
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/5599999999999?text=Quero%20fazer%20um%20pedido" target="_blank" class="btn btn-primary header-cta">
+        Peça Agora 🛒
+      </a>
+
+      <!-- Botão hambúrguer mobile -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">🔥 Aberto agora</div>
+      <h1 class="hero-title reveal">
+        O Melhor<br>
+        <span class="highlight">Lanche</span><br>
+        da Cidade
+      </h1>
+      <p class="hero-sub reveal">Hambúrgueres artesanais, pizzas irresistíveis e muito sabor em cada mordida.</p>
+      <div class="hero-btns reveal">
+        <a href="#cardapio" class="btn btn-primary">Ver Cardápio 🍕</a>
+        <a href="https://wa.me/5599999999999?text=Quero%20fazer%20um%20pedido" target="_blank" class="btn btn-outline">
+          Pedir no WhatsApp 💬
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- ========== DESTAQUES ========== -->
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature-card reveal">
+        <span class="feature-icon">⚡</span>
+        <h3>Entrega Rápida</h3>
+        <p>Seu pedido chega quentinho em até 40 minutos</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">🧑‍🍳</span>
+        <h3>Feito na Hora</h3>
+        <p>Ingredientes frescos preparados na hora do pedido</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">🏆</span>
+        <h3>Qualidade Premium</h3>
+        <p>Os melhores ingredientes para o melhor sabor</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CARDÁPIO ========== -->
+  <section id="cardapio" class="cardapio">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">O que temos hoje</p>
+        <h2 class="section-title">Nosso Cardápio</h2>
+      </div>
+
+      <!-- Tabs de categorias -->
+      <div class="tabs reveal">
+        <button class="tab active" data-category="hamburguer">🍔 Hambúrgueres</button>
+        <button class="tab" data-category="pizza">🍕 Pizzas</button>
+        <button class="tab" data-category="lanche">🌭 Lanches</button>
+      </div>
+
+      <!-- Grade de produtos -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- Hambúrgueres -->
+        <div class="product-card reveal" data-category="hamburguer">
+          <div class="product-badge">🔥 Mais Pedido</div>
+          <div class="product-emoji">🍔</div>
+          <div class="product-info">
+            <h3>Império Burguer</h3>
+            <p>Blend artesanal 180g, queijo cheddar, bacon crocante, alface, tomate e molho especial da casa</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 29,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20um%20Imp%C3%A9rio%20Burguer" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="hamburguer">
+          <div class="product-emoji">🥩</div>
+          <div class="product-info">
+            <h3>Smash Duplo</h3>
+            <p>Dois smash patties 90g, queijo americano duplo, cebola caramelizada e picles artesanal</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 34,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20um%20Smash%20Duplo" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="hamburguer">
+          <div class="product-badge promo">🏷️ Promoção</div>
+          <div class="product-emoji">🔥</div>
+          <div class="product-info">
+            <h3>Burguer Hot</h3>
+            <p>Blend 160g, pimenta jalapeño, cream cheese picante, rúcula e cebola crispy</p>
+            <div class="product-footer">
+              <span class="product-price"><s>R$ 27,90</s> R$ 22,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20um%20Burguer%20Hot" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pizzas -->
+        <div class="product-card reveal" data-category="pizza">
+          <div class="product-badge">⭐ Favorita</div>
+          <div class="product-emoji">🍕</div>
+          <div class="product-info">
+            <h3>Pizza Margherita</h3>
+            <p>Molho de tomate artesanal, mozzarella de búfala, manjericão fresco e fio de azeite</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 39,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20uma%20Pizza%20Margherita" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="pizza">
+          <div class="product-emoji">🧀</div>
+          <div class="product-info">
+            <h3>Quatro Queijos</h3>
+            <p>Mozzarella, catupiry, parmesão e gorgonzola com borda recheada de requeijão</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 44,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20uma%20Pizza%20Quatro%20Queijos" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="pizza">
+          <div class="product-badge promo">🏷️ Promoção</div>
+          <div class="product-emoji">🥩</div>
+          <div class="product-info">
+            <h3>Pizza Carne Seca</h3>
+            <p>Carne seca desfiada, catupiry, cebola roxa, pimentão e coentro fresco</p>
+            <div class="product-footer">
+              <span class="product-price"><s>R$ 48,90</s> R$ 42,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20uma%20Pizza%20Carne%20Seca" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lanches -->
+        <div class="product-card reveal" data-category="lanche">
+          <div class="product-emoji">🌭</div>
+          <div class="product-info">
+            <h3>Cachorro Quente Especial</h3>
+            <p>Salsicha grossa, purê de batata, milho, batata palha, ketchup e mostarda</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 14,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20um%20Cachorro%20Quente%20Especial" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="lanche">
+          <div class="product-badge">🔥 Novo</div>
+          <div class="product-emoji">🥪</div>
+          <div class="product-info">
+            <h3>Misto Imperial</h3>
+            <p>Pão brioche, presunto, queijo prato, alface americana, tomate e maionese temperada</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 18,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20um%20Misto%20Imperial" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="lanche">
+          <div class="product-emoji">🍟</div>
+          <div class="product-info">
+            <h3>Combo Lanche + Fritas</h3>
+            <p>Lanche à escolha + porção de batata frita crocante + refri lata 350ml</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 24,90</span>
+              <a href="https://wa.me/5599999999999?text=Quero%20pedir%20um%20Combo%20Lanche%20%2B%20Fritas" target="_blank" class="btn btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- ========== SOBRE ========== -->
+  <section id="sobre" class="sobre">
+    <div class="container sobre-inner">
+      <div class="sobre-visual reveal">
+        <div class="sobre-emoji-stack">
+          <span>🍔</span>
+          <span>🍕</span>
+          <span>🌭</span>
+        </div>
+      </div>
+      <div class="sobre-text reveal">
+        <p class="section-label">Nossa história</p>
+        <h2 class="section-title">Sabor que conquista<br>desde o primeiro bite</h2>
+        <p>O <strong>Império do Lanche</strong> nasceu com uma missão simples: oferecer lanches irresistíveis, com ingredientes frescos e um atendimento que faz você se sentir em casa.</p>
+        <p>Cada hambúrguer é montado na hora, cada pizza sai direto do forno para a sua mão. Trabalhamos todos os dias para garantir que você receba o melhor — com rapidez, qualidade e muito sabor.</p>
+        <div class="sobre-stats">
+          <div class="stat">
+            <strong>500+</strong>
+            <span>Pedidos por semana</span>
+          </div>
+          <div class="stat">
+            <strong>4.9⭐</strong>
+            <span>Avaliação média</span>
+          </div>
+          <div class="stat">
+            <strong>3 anos</strong>
+            <span>Servindo com amor</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO ========== -->
+  <section id="contato" class="contato">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Fale conosco</p>
+        <h2 class="section-title">Venha nos visitar<br>ou faça seu pedido</h2>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-card reveal">
+          <span class="contato-icon">💬</span>
+          <h3>WhatsApp</h3>
+          <p>(99) 99999-9999</p>
+          <a href="https://wa.me/5599999999999?text=Quero%20fazer%20um%20pedido" target="_blank" class="btn btn-primary">Chamar no WhatsApp</a>
+        </div>
+        <div class="contato-card reveal">
+          <span class="contato-icon">📍</span>
+          <h3>Endereço</h3>
+          <p>Rua dos Lanches, 123<br>Centro — Sua Cidade/UF</p>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-outline">Ver no Mapa</a>
+        </div>
+        <div class="contato-card reveal">
+          <span class="contato-icon">🕐</span>
+          <h3>Horário</h3>
+          <p>Seg a Sex: 17h às 23h<br>Sáb e Dom: 16h às 00h</p>
+          <span class="badge-open">✅ Aberto agora</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span>👑</span>
+        <strong>Império do Lanche</strong>
+      </div>
+      <p class="footer-tagline">O reino do sabor te espera 🔥</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram" class="social-btn">📸 Instagram</a>
+        <a href="#" aria-label="Facebook" class="social-btn">👍 Facebook</a>
+        <a href="https://wa.me/5599999999999" target="_blank" aria-label="WhatsApp" class="social-btn">💬 WhatsApp</a>
+      </div>
+      <p class="footer-copy">© 2025 Império do Lanche — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- ========== BOTÃO FLUTUANTE WHATSAPP ========== -->
+  <a href="https://wa.me/5599999999999?text=Quero%20fazer%20um%20pedido" target="_blank" class="whatsapp-float" aria-label="Pedir pelo WhatsApp">
+    💬
+    <span class="whatsapp-tooltip">Peça agora!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
